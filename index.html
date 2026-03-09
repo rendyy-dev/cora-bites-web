@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cora Bites - Kue Lebaran Premium</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Lato/Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Lato&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Styles untuk Animasi & Efek -->
+    <style>
+        * { font-family: 'Inter', 'Lato', sans-serif; }
+        h1, h2, h3, .font-playfair { font-family: 'Playfair Display', serif; }
+        /* Animasi Fade-in */
+        body { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+        /* Efek Hover Zoom pada Gambar */
+        .img-hover-zoom { overflow: hidden; }
+        .img-hover-zoom img { transition: transform 0.5s ease; }
+        .img-hover-zoom:hover img { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-[#faf3e0] text-gray-800"> <!-- Cream/Warm Sand Background -->
+
+    <!-- Navbar Glassmorphism -->
+    <nav class="sticky top-0 z-50 bg-white/30 backdrop-blur-md shadow-sm border-b border-white/20">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo dengan Font Homemade -->
+            <a href="index.html" class="text-2xl font-bold font-playfair text-[#a15e3b] tracking-wide">Cora Bites</a>
+            <!-- Menu -->
+            <div class="hidden md:flex space-x-8 text-gray-700 font-medium">
+                <a href="index.html" class="hover:text-[#b04f2f] transition">Home</a>
+                <a href="menu.html" class="hover:text-[#b04f2f] transition">Menu</a>
+                <a href="about.html" class="hover:text-[#b04f2f] transition">Tentang</a>
+                <a href="contact.html" class="hover:text-[#b04f2f] transition">Pesan</a>
+            </div>
+            <!-- Mobile Menu Button (Sederhana) -->
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-[#a15e3b] focus:outline-none">☰</button>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md px-6 pt-2 pb-4 text-center">
+            <a href="index.html" class="block py-2 hover:text-[#b04f2f]">Home</a>
+            <a href="menu.html" class="block py-2 hover:text-[#b04f2f]">Menu</a>
+            <a href="about.html" class="block py-2 hover:text-[#b04f2f]">Tentang</a>
+            <a href="contact.html" class="block py-2 hover:text-[#b04f2f]">Pesan</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-b from-[#faf3e0] to-[#f5e6d3]">
+            <div class="container mx-auto px-6 py-20 md:py-28 flex flex-col-reverse md:flex-row items-center">
+                <!-- Teks Hero -->
+                <div class="md:w-1/2 text-center md:text-left mt-10 md:mt-0">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-playfair text-[#4a3729] leading-tight">
+                        Sajikan Kehangatan <span class="text-[#b04f2f]">Lebaran</span> dengan Cora Bites
+                    </h1>
+                    <p class="text-lg text-gray-600 mt-4 max-w-lg mx-auto md:mx-0">
+                        Kue kering premium dengan resep turun-temurun. Dibuat dari bahan pilihan untuk momen spesial bersama keluarga.
+                    </p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="menu.html" class="bg-[#b04f2f] hover:bg-[#8f3f24] text-white font-semibold py-3 px-8 rounded-full shadow-lg transition duration-300 text-center">Lihat Katalog</a>
+                        <a href="contact.html" class="border-2 border-[#b04f2f] text-[#b04f2f] hover:bg-[#b04f2f] hover:text-white font-semibold py-3 px-8 rounded-full transition duration-300 text-center">Pesan Sekarang</a>
+                    </div>
+                </div>
+                <!-- Gambar Hero (Placeholder) -->
+                <div class="md:w-1/2 flex justify-center img-hover-zoom rounded-2xl shadow-2xl">
+                    <img src="/assets/hero-kue.jpg" alt="Cora Bites Hero" class="rounded-2xl w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Seller Section -->
+        <section class="container mx-auto px-6 py-20">
+            <h2 class="text-3xl md:text-4xl font-bold font-playfair text-center text-[#4a3729] mb-4">Best Seller Kami</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Pilihan favorit pelanggan yang paling laris setiap Lebaran.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: Nastar -->
+                <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="img-hover-zoom h-56">
+                        <img src="/assets/kue_nastar.png" alt="Nastar" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold font-playfair text-[#4a3729]">Nastar Keju</h3>
+                        <p class="text-gray-600 mt-2">Lumer di mulut dengan selai nanas homemade dan taburan keju gurih.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-2xl font-bold text-[#b04f2f]">Rp85.000</span>
+                            <a href="contact.html" class="bg-[#b04f2f] text-white px-4 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2: Kastengel -->
+                <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="img-hover-zoom h-56">
+                        <img src="/assets/kue_kastengel.jpg" alt="Kastengel" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold font-playfair text-[#4a3729]">Kastengel Premium</h3>
+                        <p class="text-gray-600 mt-2">Renyah dan gurih dengan keju edam parut asli, tanpa pengawet.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-2xl font-bold text-[#b04f2f]">Rp95.000</span>
+                            <a href="contact.html" class="bg-[#b04f2f] text-white px-4 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3: Putri Salju -->
+                <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <div class="img-hover-zoom h-56">
+                        <img src="/assets/kue_salju.jpg" alt="Putri Salju" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold font-playfair text-[#4a3729]">Putri Salju Almond</h3>
+                        <p class="text-gray-600 mt-2">Lembut dan lumer dengan taburan gula halus dan kacang almond.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-2xl font-bold text-[#b04f2f]">Rp90.000</span>
+                            <a href="contact.html" class="bg-[#b04f2f] text-white px-4 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimoni Section -->
+        <section class="bg-[#f5e6d3] py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold font-playfair text-center text-[#4a3729] mb-4">Apa Kata Mereka?</h2>
+                <p class="text-center text-gray-600 mb-12">Testimoni pelanggan setia Cora Bites.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-white p-8 rounded-2xl shadow-md">
+                        <p class="text-gray-600 italic">"Nastarnya enak banget, lembut dan wangi. Anak-anak sampai rebutan. Tahun depan pasti pesan lagi!"</p>
+                        <div class="mt-4 font-semibold text-[#4a3729]">— Sarah, Jakarta</div>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-md">
+                        <p class="text-gray-600 italic">"Kastengelnya renyah dan gurih, cocok untuk suguhan tamu. Kemasannya juga cantik dan premium."</p>
+                        <div class="mt-4 font-semibold text-[#4a3729]">— Dewi, Bandung</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#4a3729] text-[#faf3e0] py-10">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="text-2xl font-bold font-playfair">Cora Bites</span>
+                <p class="text-sm mt-2">© 2024 Cora Bites. Semua hak dilindungi.</p>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-6 text-sm">
+                <a href="#" class="hover:text-white">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-white">Syarat & Ketentuan</a>
+                <a href="contact.html" class="hover:text-white">Hubungi Kami</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JS untuk Mobile Menu -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>

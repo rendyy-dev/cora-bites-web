@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Cora Bites</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Lato&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', 'Lato', sans-serif; }
+        h1, h2, h3, .font-playfair { font-family: 'Playfair Display', serif; }
+        body { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-[#faf3e0] text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white/30 backdrop-blur-md shadow-sm border-b border-white/20">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold font-playfair text-[#a15e3b] tracking-wide">Cora Bites</a>
+            <div class="hidden md:flex space-x-8 text-gray-700 font-medium">
+                <a href="index.html" class="hover:text-[#b04f2f] transition">Home</a>
+                <a href="menu.html" class="hover:text-[#b04f2f] transition">Menu</a>
+                <a href="about.html" class="text-[#b04f2f] font-semibold">Tentang</a>
+                <a href="contact.html" class="hover:text-[#b04f2f] transition">Pesan</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-[#a15e3b] focus:outline-none">☰</button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md px-6 pt-2 pb-4 text-center">
+            <a href="index.html" class="block py-2 hover:text-[#b04f2f]">Home</a>
+            <a href="menu.html" class="block py-2 hover:text-[#b04f2f]">Menu</a>
+            <a href="about.html" class="block py-2 text-[#b04f2f] font-semibold">Tentang</a>
+            <a href="contact.html" class="block py-2 hover:text-[#b04f2f]">Pesan</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6 py-20">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold font-playfair text-center text-[#4a3729] mb-8">Cerita di Balik Resep</h1>
+            
+            <!-- Gambar Placeholder -->
+            <div class="rounded-2xl overflow-hidden shadow-xl mb-12">
+                <img src="/assets/about-kue.jpg" alt="Keluarga Cora Bites" class="w-full h-auto">
+            </div>
+
+            <!-- Konten Cerita -->
+            <div class="prose prose-lg mx-auto text-gray-700 space-y-6">
+                <p class="lead text-xl text-[#4a3729] font-semibold">
+                    Cora Bites lahir dari kecintaan seorang ibu terhadap seni membuat kue untuk keluarga tercinta.
+                </p>
+                <p>
+                    Berawal dari dapur kecil di rumah pada tahun 2015, kami memulai tradisi membuat kue kering untuk menyambut Lebaran. Resep-resep yang kami gunakan adalah warisan turun-temurun dari nenek, yang selalu berhasil membuat momen berkumpul bersama keluarga menjadi lebih hangat dan manis.
+                </p>
+                <p>
+                    Seiring waktu, permintaan dari tetangga dan kerabat mulai berdatangan. Mereka jatuh cinta dengan tekstur kue yang pas, rasa yang autentik, dan kualitas bahan yang kami gunakan. Dari situlah, Cora Bites resmi berdiri sebagai toko kue rumahan yang mengedepankan kualitas premium.
+                </p>
+                <h2 class="text-2xl font-playfair font-bold text-[#4a3729] mt-8">Komitmen Kualitas</h2>
+                <p>
+                    Kami percaya bahwa kue yang enak lahir dari bahan yang berkualitas. Oleh karena itu, kami hanya menggunakan:
+                </p>
+                <ul class="list-disc list-inside">
+                    <li><span class="font-semibold">Mentega Eropa</span> untuk aroma yang lebih harum dan tekstur yang lembut.</li>
+                    <li><span class="font-semibold">Keju Edam & Gouda</span> asli untuk rasa gurih yang maksimal.</li>
+                    <li><span class="font-semibold">Selai Nanas Homemade</span> tanpa pengawet, dengan kadar gula pas.</li>
+                    <li><span class="font-semibold">Kacang Almond</span> premium yang dipanggang sempurna.</li>
+                </ul>
+                <p>
+                    Setiap toples kue yang keluar dari dapur kami, selalu melalui proses quality control yang ketat untuk memastikan Anda mendapatkan yang terbaik.
+                </p>
+                <p class="italic border-l-4 border-[#b04f2f] pl-4 py-2">
+                    "Kami tidak hanya menjual kue, tetapi kami menyajikan kehangatan dan kenangan manis untuk keluarga Anda."
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#4a3729] text-[#faf3e0] py-10 mt-20">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="text-2xl font-bold font-playfair">Cora Bites</span>
+                <p class="text-sm mt-2">© 2024 Cora Bites. Semua hak dilindungi.</p>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-6 text-sm">
+                <a href="#" class="hover:text-white">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-white">Syarat & Ketentuan</a>
+                <a href="contact.html" class="hover:text-white">Hubungi Kami</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>

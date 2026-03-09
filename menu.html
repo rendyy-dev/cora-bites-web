@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Katalog - Cora Bites</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Lato&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', 'Lato', sans-serif; }
+        h1, h2, h3, .font-playfair { font-family: 'Playfair Display', serif; }
+        body { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+        html { scroll-behavior: smooth; }
+        .img-hover-zoom { overflow: hidden; }
+        .img-hover-zoom img { transition: transform 0.5s ease; }
+        .img-hover-zoom:hover img { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-[#faf3e0] text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white/30 backdrop-blur-md shadow-sm border-b border-white/20">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold font-playfair text-[#a15e3b] tracking-wide">Cora Bites</a>
+            <div class="hidden md:flex space-x-8 text-gray-700 font-medium">
+                <a href="index.html" class="hover:text-[#b04f2f] transition">Home</a>
+                <a href="menu.html" class="text-[#b04f2f] font-semibold">Menu</a>
+                <a href="about.html" class="hover:text-[#b04f2f] transition">Tentang</a>
+                <a href="contact.html" class="hover:text-[#b04f2f] transition">Pesan</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-[#a15e3b] focus:outline-none">☰</button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md px-6 pt-2 pb-4 text-center">
+            <a href="index.html" class="block py-2 hover:text-[#b04f2f]">Home</a>
+            <a href="menu.html" class="block py-2 text-[#b04f2f] font-semibold">Menu</a>
+            <a href="about.html" class="block py-2 hover:text-[#b04f2f]">Tentang</a>
+            <a href="contact.html" class="block py-2 hover:text-[#b04f2f]">Pesan</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6 py-20">
+        <h1 class="text-4xl md:text-5xl font-bold font-playfair text-center text-[#4a3729] mb-4">Katalog Kue Kering</h1>
+        <p class="text-center text-gray-600 mb-16 max-w-2xl mx-auto">Semua kue dibuat fresh dengan resep turun-temurun. Pilih favoritmu!</p>
+
+        <!-- Grid Menu -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Menu Item 1 -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                <div class="img-hover-zoom h-64">
+                    <img src="/assets/kue_nastar.png" alt="Nastar Keju" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold font-playfair text-[#4a3729]">Nastar Keju</h3>
+                    <p class="text-gray-600 mt-2">Butter cookies dengan isian selai nanas homemade. Taburan keju parut di atasnya.</p>
+                    <p class="text-sm text-gray-500 mt-2">Berat: 350gr</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-[#b04f2f]">Rp85.000</span>
+                        <a href="contact.html" class="bg-[#b04f2f] text-white px-5 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan via WA</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu Item 2 -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                <div class="img-hover-zoom h-64">
+                    <img src="/assets/kue_kastengel.jpg" alt="Kastengel" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold font-playfair text-[#4a3729]">Kastengel</h3>
+                    <p class="text-gray-600 mt-2">Stik keju gurih dan renyah dengan keju edam parut asli. Tanpa pengawet.</p>
+                    <p class="text-sm text-gray-500 mt-2">Berat: 350gr</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-[#b04f2f]">Rp95.000</span>
+                        <a href="contact.html" class="bg-[#b04f2f] text-white px-5 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan via WA</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu Item 3 -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                <div class="img-hover-zoom h-64">
+                    <img src="/assets/kue_salju.jpg" alt="Putri Salju" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold font-playfair text-[#4a3729]">Putri Salju Almond</h3>
+                    <p class="text-gray-600 mt-2">Kue kering bertabur gula halus dengan potongan kacang almond di setiap gigitan.</p>
+                    <p class="text-sm text-gray-500 mt-2">Berat: 350gr</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-[#b04f2f]">Rp90.000</span>
+                        <a href="contact.html" class="bg-[#b04f2f] text-white px-5 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan via WA</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu Item 4 (Tambahan) -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                <div class="img-hover-zoom h-64">
+                    <img src="/assets/kue_chip.jpg" alt="Chocolate Chips" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold font-playfair text-[#4a3729]">Choco Chips Cookies</h3>
+                    <p class="text-gray-600 mt-2">Cookies dengan coklat chip premium, renyah di luar dan lembut di dalam.</p>
+                    <p class="text-sm text-gray-500 mt-2">Berat: 300gr</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-[#b04f2f]">Rp88.000</span>
+                        <a href="contact.html" class="bg-[#b04f2f] text-white px-5 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan via WA</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu Item 5 -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                <div class="img-hover-zoom h-64">
+                    <img src="/assets/kue_lidah_kucing.jpg" alt="Lidah Kucing" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold font-playfair text-[#4a3729]">Lidah Kucing</h3>
+                    <p class="text-gray-600 mt-2">Renyah dan tipis, dengan rasa butter yang kuat. Tersedia rasa original dan pandan.</p>
+                    <p class="text-sm text-gray-500 mt-2">Berat: 250gr</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-[#b04f2f]">Rp75.000</span>
+                        <a href="contact.html" class="bg-[#b04f2f] text-white px-5 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan via WA</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu Item 6 -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                <div class="img-hover-zoom h-64">
+                    <img src="/assets/kue_sagu.jpg" alt="Sagu Keju" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold font-playfair text-[#4a3729]">Sagu Keju</h3>
+                    <p class="text-gray-600 mt-2">Lembut dan lumer di mulut, dengan rasa keju yang gurih. Dibuat dari sagu pilihan.</p>
+                    <p class="text-sm text-gray-500 mt-2">Berat: 300gr</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-[#b04f2f]">Rp92.000</span>
+                        <a href="contact.html" class="bg-[#b04f2f] text-white px-5 py-2 rounded-full text-sm hover:bg-[#8f3f24] transition">Pesan via WA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#4a3729] text-[#faf3e0] py-10 mt-20">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="text-2xl font-bold font-playfair">Cora Bites</span>
+                <p class="text-sm mt-2">© 2024 Cora Bites. Semua hak dilindungi.</p>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-6 text-sm">
+                <a href="#" class="hover:text-white">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-white">Syarat & Ketentuan</a>
+                <a href="contact.html" class="hover:text-white">Hubungi Kami</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Sekarang - Cora Bites</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Lato&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', 'Lato', sans-serif; }
+        h1, h2, h3, .font-playfair { font-family: 'Playfair Display', serif; }
+        body { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-[#faf3e0] text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white/30 backdrop-blur-md shadow-sm border-b border-white/20">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold font-playfair text-[#a15e3b] tracking-wide">Cora Bites</a>
+            <div class="hidden md:flex space-x-8 text-gray-700 font-medium">
+                <a href="index.html" class="hover:text-[#b04f2f] transition">Home</a>
+                <a href="menu.html" class="hover:text-[#b04f2f] transition">Menu</a>
+                <a href="about.html" class="hover:text-[#b04f2f] transition">Tentang</a>
+                <a href="contact.html" class="text-[#b04f2f] font-semibold">Pesan</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-[#a15e3b] focus:outline-none">☰</button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md px-6 pt-2 pb-4 text-center">
+            <a href="index.html" class="block py-2 hover:text-[#b04f2f]">Home</a>
+            <a href="menu.html" class="block py-2 hover:text-[#b04f2f]">Menu</a>
+            <a href="about.html" class="block py-2 hover:text-[#b04f2f]">Tentang</a>
+            <a href="contact.html" class="block py-2 text-[#b04f2f] font-semibold">Pesan</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6 py-20">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold font-playfair text-center text-[#4a3729] mb-4">Pesan Sekarang</h1>
+            <p class="text-center text-gray-600 mb-12">Isi formulir di bawah ini, dan pesanan Anda akan langsung dikirimkan ke WhatsApp kami.</p>
+
+            <!-- Form Pemesanan -->
+            <div class="bg-white/70 backdrop-blur-md rounded-3xl shadow-xl p-8 md:p-12">
+                <form id="orderForm" class="space-y-6">
+                    <!-- Nama -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap <span class="text-red-500">*</span></label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#b04f2f] focus:border-transparent outline-none bg-white/70" placeholder="Contoh: Siti Aminah">
+                    </div>
+
+                    <!-- No. WhatsApp -->
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">No. WhatsApp <span class="text-red-500">*</span></label>
+                        <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#b04f2f] focus:border-transparent outline-none bg-white/70" placeholder="Contoh: 08123456789">
+                    </div>
+
+                    <!-- Alamat -->
+                    <div>
+                        <label for="address" class="block text-sm font-medium text-gray-700 mb-1">Alamat Lengkap <span class="text-red-500">*</span></label>
+                        <textarea id="address" name="address" rows="3" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#b04f2f] focus:border-transparent outline-none bg-white/70" placeholder="Contoh: Jl. Sudirman No. 123, Jakarta"></textarea>
+                    </div>
+
+                    <!-- Detail Pesanan -->
+                    <div>
+                        <label for="order_details" class="block text-sm font-medium text-gray-700 mb-1">Detail Pesanan <span class="text-red-500">*</span></label>
+                        <textarea id="order_details" name="order_details" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#b04f2f] focus:border-transparent outline-none bg-white/70" placeholder="Contoh: Nastar Keju 2 toples, Kastengel 1 toples. Tolong sertakan piringan."></textarea>
+                        <p class="text-xs text-gray-500 mt-1">Sebutkan nama kue, jumlah, dan catatan khusus (jika ada).</p>
+                    </div>
+
+                    <!-- Tombol Kirim -->
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-[#b04f2f] hover:bg-[#8f3f24] text-white font-bold py-4 px-6 rounded-full shadow-lg transition duration-300 text-lg">
+                            Kirim Pesanan via WhatsApp
+                        </button>
+                    </div>
+                </form>
+                <p class="text-xs text-gray-400 text-center mt-6">Dengan mengirimkan formulir ini, Anda akan diarahkan ke aplikasi WhatsApp untuk menyelesaikan pemesanan.</p>
+            </div>
+
+            <!-- Kontak Alternatif -->
+            <div class="mt-12 text-center">
+                <p class="text-gray-600">Atau hubungi kami langsung di:</p>
+                <a href="https://wa.me/6281234567890" target="_blank" class="inline-flex items-center justify-center gap-2 text-[#b04f2f] font-semibold hover:underline mt-2">
+                    <span>📞 +62 812-3456-7890</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#4a3729] text-[#faf3e0] py-10 mt-20">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="text-2xl font-bold font-playfair">Cora Bites</span>
+                <p class="text-sm mt-2">© 2024 Cora Bites. Semua hak dilindungi.</p>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-6 text-sm">
+                <a href="#" class="hover:text-white">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-white">Syarat & Ketentuan</a>
+                <a href="contact.html" class="hover:text-white">Hubungi Kami</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk Integrasi WhatsApp -->
+    <script>
+        const form = document.getElementById('orderForm');
+        if (form) {
+            form.addEventListener('submit', function(event) {
+                event.preventDefault(); // Mencegah pengiriman form secara default
+
+                // Ambil data dari form
+                const name = document.getElementById('name').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const address = document.getElementById('address').value.trim();
+                const orderDetails = document.getElementById('order_details').value.trim();
+
+                // Validasi sederhana (sudah dihandle oleh required, tapi untuk jaga-jaga)
+                if (!name || !phone || !address || !orderDetails) {
+                    alert('Harap isi semua field yang diperlukan.');
+                    return;
+                }
+
+                // Nomor WhatsApp tujuan (GANTI DENGAN NOMOR ASLI CORA BITES)
+                const whatsappNumber = '6281234567890'; // Contoh: 6281234567890 (tanpa + atau spasi)
+
+                // Membuat pesan yang akan dikirim
+                const message = `Halo Cora Bites, saya ingin memesan:%0A%0A
+*Nama*: ${name}%0A
+*No. WhatsApp*: ${phone}%0A
+*Alamat*: ${address}%0A
+*Detail Pesanan*: ${orderDetails}%0A%0A
+Mohon infokan total harga dan estimasi pengiriman. Terima kasih.`;
+
+                // Membuat URL WhatsApp
+                const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+
+                // Arahkan pengguna ke WhatsApp
+                window.open(whatsappUrl, '_blank');
+            });
+        }
+    </script>
+
+    <!-- Mobile Menu JS -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
